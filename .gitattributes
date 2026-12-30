@@ -1,0 +1,18 @@
+* text=auto
+
+*.cs text diff=csharp
+*.shader text
+*.uss text
+*.tss text
+*.meta text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
+*.mat text eol=lf
+*.controller text eol=lf
+*.mask text eol=lf
+
+*.fbx binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.asset -text

@@ -1,0 +1,574 @@
+fileFormatVersion: 2
+guid: 7e6a83b08e6e1f74ea2539777123cfee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7681316395617945099
+    second: mark_frost_0
+  - first:
+      213: 2723222972990162871
+    second: mark_frost_1
+  - first:
+      213: 2283887500753762189
+    second: mark_frost_2
+  - first:
+      213: -8476148599711328016
+    second: mark_frost_3
+  - first:
+      213: 7339936825680064473
+    second: mark_frost_4
+  - first:
+      213: 3691258377096967698
+    second: mark_frost_5
+  - first:
+      213: -3579873321895794586
+    second: mark_frost_6
+  - first:
+      213: -1732544822035795500
+    second: mark_frost_7
+  - first:
+      213: -6830430363407680807
+    second: mark_frost_8
+  - first:
+      213: 1078063480024041120
+    second: mark_frost_9
+  - first:
+      213: -7005448852040554055
+    second: mark_frost_10
+  - first:
+      213: 5301985072321990374
+    second: mark_frost_11
+  - first:
+      213: -2501732026269358754
+    second: mark_frost_12
+  - first:
+      213: 4836936162142554267
+    second: mark_frost_13
+  - first:
+      213: 7029143287676907200
+    second: mark_frost_14
+  - first:
+      213: 2837614790407788508
+    second: mark_frost_15
+  - first:
+      213: 4269552939349371073
+    second: mark_frost_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 8
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mark_frost_0
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 884
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0601308094899a60800000000000000
+      internalID: 7681316395617945099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_1
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 878
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7034d9dd4dac520800000000000000
+      internalID: 2723222972990162871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_2
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 821
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87f165d49ff1bf10800000000000000
+      internalID: 2283887500753762189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_3
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 841
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f818c2d1cbae5a80800000000000000
+      internalID: -8476148599711328016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_4
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 811
+        width: 63
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfe77087a1bcd560800000000000000
+      internalID: 7339936825680064473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_5
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 630
+        width: 115
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216bc05dfebf93330800000000000000
+      internalID: 3691258377096967698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_6
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 630
+        width: 182
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668e0834e2cb15ec0800000000000000
+      internalID: -3579873321895794586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_7
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 696
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d13d1de9a3c4f7e0800000000000000
+      internalID: -1732544822035795500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_8
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 690
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dafa0e06cf6531a0800000000000000
+      internalID: -6830430363407680807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_9
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 660
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a68724f50d06fe00800000000000000
+      internalID: 1078063480024041120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_10
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 648
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b964f1b265a7ce90800000000000000
+      internalID: -7005448852040554055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_11
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 644
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee0d28055f649940800000000000000
+      internalID: 5301985072321990374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_12
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 602
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e552ff21aff084dd0800000000000000
+      internalID: -2501732026269358754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_13
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 535
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b988fb1ffcf302340800000000000000
+      internalID: 4836936162142554267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_14
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 528
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cead4104988c8160800000000000000
+      internalID: 7029143287676907200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_15
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 544
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd796a71e9b316720800000000000000
+      internalID: 2837614790407788508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_frost_16
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 493
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8e4abf6cf704b30800000000000000
+      internalID: 4269552939349371073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mark_frost_0: 7681316395617945099
+      mark_frost_1: 2723222972990162871
+      mark_frost_10: -7005448852040554055
+      mark_frost_11: 5301985072321990374
+      mark_frost_12: -2501732026269358754
+      mark_frost_13: 4836936162142554267
+      mark_frost_14: 7029143287676907200
+      mark_frost_15: 2837614790407788508
+      mark_frost_16: 4269552939349371073
+      mark_frost_2: 2283887500753762189
+      mark_frost_3: -8476148599711328016
+      mark_frost_4: 7339936825680064473
+      mark_frost_5: 3691258377096967698
+      mark_frost_6: -3579873321895794586
+      mark_frost_7: -1732544822035795500
+      mark_frost_8: -6830430363407680807
+      mark_frost_9: 1078063480024041120
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: sp1
+  assetBundleName: 
+  assetBundleVariant: 

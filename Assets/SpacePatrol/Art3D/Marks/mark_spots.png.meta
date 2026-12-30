@@ -1,0 +1,1224 @@
+fileFormatVersion: 2
+guid: 12402d93c9349cc47b8dddc987b793df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 710181403771301148
+    second: mark_spots_0
+  - first:
+      213: -4379214335413376282
+    second: mark_spots_1
+  - first:
+      213: -1768533970000048247
+    second: mark_spots_2
+  - first:
+      213: -1416723999473646438
+    second: mark_spots_3
+  - first:
+      213: 7679851255230798939
+    second: mark_spots_4
+  - first:
+      213: 4852934165792082807
+    second: mark_spots_5
+  - first:
+      213: -9133586500187464380
+    second: mark_spots_6
+  - first:
+      213: 3383572855122133359
+    second: mark_spots_7
+  - first:
+      213: -2387663250575261068
+    second: mark_spots_8
+  - first:
+      213: -7072304618876340651
+    second: mark_spots_9
+  - first:
+      213: -3835474608879631477
+    second: mark_spots_10
+  - first:
+      213: -1623610404714768955
+    second: mark_spots_11
+  - first:
+      213: -1743710978339514507
+    second: mark_spots_12
+  - first:
+      213: 608297758720039430
+    second: mark_spots_13
+  - first:
+      213: 2835530239262378322
+    second: mark_spots_14
+  - first:
+      213: -7619928905855897151
+    second: mark_spots_15
+  - first:
+      213: -948791253487657902
+    second: mark_spots_16
+  - first:
+      213: 6302126618325757780
+    second: mark_spots_17
+  - first:
+      213: -1073639797705588579
+    second: mark_spots_18
+  - first:
+      213: -6014363525588011923
+    second: mark_spots_19
+  - first:
+      213: 5313940568669153819
+    second: mark_spots_20
+  - first:
+      213: 4960588916620918514
+    second: mark_spots_21
+  - first:
+      213: 615992940072042492
+    second: mark_spots_22
+  - first:
+      213: 2449560049723667451
+    second: mark_spots_23
+  - first:
+      213: 3152890961636913385
+    second: mark_spots_24
+  - first:
+      213: 4469570814854522677
+    second: mark_spots_25
+  - first:
+      213: 4134600118742076853
+    second: mark_spots_26
+  - first:
+      213: 6021474386274370437
+    second: mark_spots_27
+  - first:
+      213: 4351680530455163194
+    second: mark_spots_28
+  - first:
+      213: 8583249316983060940
+    second: mark_spots_29
+  - first:
+      213: -7439965136804785991
+    second: mark_spots_30
+  - first:
+      213: 3099272310123897775
+    second: mark_spots_31
+  - first:
+      213: -1235499324985980546
+    second: mark_spots_32
+  - first:
+      213: 1513478945678585585
+    second: mark_spots_33
+  - first:
+      213: -6220325629123389406
+    second: mark_spots_34
+  - first:
+      213: -8361482977594676723
+    second: mark_spots_35
+  - first:
+      213: 8335237111826743174
+    second: mark_spots_36
+  - first:
+      213: 1353217269762719100
+    second: mark_spots_37
+  - first:
+      213: -4352847217518128996
+    second: mark_spots_38
+  - first:
+      213: -6972126488111814688
+    second: mark_spots_39
+  - first:
+      213: -2867711319601800746
+    second: mark_spots_40
+  - first:
+      213: 8135741829992663491
+    second: mark_spots_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 8
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mark_spots_0
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 843
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d60e959321bd900800000000000000
+      internalID: 710181403771301148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_1
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 819
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea236693c7e933c0800000000000000
+      internalID: -4379214335413376282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_2
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 847
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f8fe079b7e477e0800000000000000
+      internalID: -1768533970000048247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_3
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 818
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a944a925709c65ce0800000000000000
+      internalID: -1416723999473646438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_4
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 786
+        width: 45
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c9edbe600549a60800000000000000
+      internalID: 7679851255230798939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_5
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 794
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bc46e69e5195340800000000000000
+      internalID: 4852934165792082807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_6
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 793
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dd50b487bfe3180800000000000000
+      internalID: -9133586500187464380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_7
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 798
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f618535b59dd4fe20800000000000000
+      internalID: 3383572855122133359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_8
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 778
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472053a8ce05dded0800000000000000
+      internalID: -2387663250575261068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_9
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 777
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55675887b602add90800000000000000
+      internalID: -7072304618876340651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_10
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 754
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8303b81a28a5cac0800000000000000
+      internalID: -3835474608879631477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_11
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 760
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5195d60f6c779e0800000000000000
+      internalID: -1623610404714768955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_12
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 731
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577df119a181dc7e0800000000000000
+      internalID: -1743710978339514507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_13
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 705
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a9c22b69b117800800000000000000
+      internalID: 608297758720039430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_14
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 693
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259cc15bab3d95720800000000000000
+      internalID: 2835530239262378322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_15
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 699
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c17ab04803904690800000000000000
+      internalID: -7619928905855897151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_16
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 693
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25cded1c16735d2f0800000000000000
+      internalID: -948791253487657902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_17
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 704
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f27dee4c6a57750800000000000000
+      internalID: 6302126618325757780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_18
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 704
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d904909da4aa911f0800000000000000
+      internalID: -1073639797705588579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_19
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 642
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64b24b2d30b88ca0800000000000000
+      internalID: -6014363525588011923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_20
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 653
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1aef01fac8eeb940800000000000000
+      internalID: 5313940568669153819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_21
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 641
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fefdeb565d87d440800000000000000
+      internalID: 4960588916620918514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_22
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 655
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff7429b0527c8800800000000000000
+      internalID: 615992940072042492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_23
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 598
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf374cb03e59ef120800000000000000
+      internalID: 2449560049723667451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_24
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 613
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e078e7ff9151cb20800000000000000
+      internalID: 3152890961636913385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_25
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 578
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5376bdda9fa170e30800000000000000
+      internalID: 4469570814854522677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_26
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 570
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdc8e5e6ec016930800000000000000
+      internalID: 4134600118742076853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_27
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 571
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5834ff91d03909350800000000000000
+      internalID: 6021474386274370437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_28
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 573
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3173c1e266446c30800000000000000
+      internalID: 4351680530455163194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_29
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 532
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9b36d17c3dd1770800000000000000
+      internalID: 8583249316983060940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_30
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 550
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0d57f602fefb890800000000000000
+      internalID: -7439965136804785991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_31
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 540
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3a323deb3d20b20800000000000000
+      internalID: 3099272310123897775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_32
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 532
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79c9fde8ef9adee0800000000000000
+      internalID: -1235499324985980546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_33
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 500
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe64341515f00510800000000000000
+      internalID: 1513478945678585585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_34
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 530
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22897d80cc6fca9a0800000000000000
+      internalID: -6220325629123389406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_35
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 513
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a6efc688b06fb80800000000000000
+      internalID: -8361482977594676723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_36
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 499
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ff511cdf5bca370800000000000000
+      internalID: 8335237111826743174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_37
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 507
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d712cefe797c210800000000000000
+      internalID: 1353217269762719100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_38
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 513
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90d84e94849793c0800000000000000
+      internalID: -4352847217518128996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_39
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 487
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7e00326e70e3f90800000000000000
+      internalID: -6972126488111814688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_40
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 487
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d994c4afb7d338d0800000000000000
+      internalID: -2867711319601800746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mark_spots_41
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 487
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9cff0e616f7e070800000000000000
+      internalID: 8135741829992663491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mark_spots_0: 710181403771301148
+      mark_spots_1: -4379214335413376282
+      mark_spots_10: -3835474608879631477
+      mark_spots_11: -1623610404714768955
+      mark_spots_12: -1743710978339514507
+      mark_spots_13: 608297758720039430
+      mark_spots_14: 2835530239262378322
+      mark_spots_15: -7619928905855897151
+      mark_spots_16: -948791253487657902
+      mark_spots_17: 6302126618325757780
+      mark_spots_18: -1073639797705588579
+      mark_spots_19: -6014363525588011923
+      mark_spots_2: -1768533970000048247
+      mark_spots_20: 5313940568669153819
+      mark_spots_21: 4960588916620918514
+      mark_spots_22: 615992940072042492
+      mark_spots_23: 2449560049723667451
+      mark_spots_24: 3152890961636913385
+      mark_spots_25: 4469570814854522677
+      mark_spots_26: 4134600118742076853
+      mark_spots_27: 6021474386274370437
+      mark_spots_28: 4351680530455163194
+      mark_spots_29: 8583249316983060940
+      mark_spots_3: -1416723999473646438
+      mark_spots_30: -7439965136804785991
+      mark_spots_31: 3099272310123897775
+      mark_spots_32: -1235499324985980546
+      mark_spots_33: 1513478945678585585
+      mark_spots_34: -6220325629123389406
+      mark_spots_35: -8361482977594676723
+      mark_spots_36: 8335237111826743174
+      mark_spots_37: 1353217269762719100
+      mark_spots_38: -4352847217518128996
+      mark_spots_39: -6972126488111814688
+      mark_spots_4: 7679851255230798939
+      mark_spots_40: -2867711319601800746
+      mark_spots_41: 8135741829992663491
+      mark_spots_5: 4852934165792082807
+      mark_spots_6: -9133586500187464380
+      mark_spots_7: 3383572855122133359
+      mark_spots_8: -2387663250575261068
+      mark_spots_9: -7072304618876340651
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: sp1
+  assetBundleName: 
+  assetBundleVariant: 

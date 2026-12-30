@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &323771231905131448
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -2343473628565813250, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0066601993
+      objectReference: {fileID: 0}
+    - target: {fileID: -2343473628565813250, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.008979029
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_Name
+      value: H01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1630794972795428178, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1630794972795428178, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 3cca597c89142c14eb23e087cd4ac08d, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_CullingMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9099941964458641917}
+  m_SourcePrefab: {fileID: 100100000, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+--- !u!1 &630272954663376617 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 8e17cbb289f8b8041af1e56f52886270, type: 3}
+  m_PrefabInstance: {fileID: 323771231905131448}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9099941964458641917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 630272954663376617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d4b8c87a22d29a4f85eeac6c2553e49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpacePatrol.SecurityGuardController
+  walkSpeed: 1.4
+  runSpeed: 3.1
+  turnSpeed: 420
+  post: {fileID: 0}
+  doorPad: {fileID: 0}
+  gripWeight: 0.85

@@ -1,0 +1,1848 @@
+fileFormatVersion: 2
+guid: 80a20bde10fbfd94cb5adfd8c9806cf2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8968944731637388474
+    second: F01_opacity_color_0
+  - first:
+      213: 4918024515109271106
+    second: F01_opacity_color_1
+  - first:
+      213: 1923388342764324503
+    second: F01_opacity_color_2
+  - first:
+      213: -8379950581137398313
+    second: F01_opacity_color_3
+  - first:
+      213: -3111046338327932146
+    second: F01_opacity_color_4
+  - first:
+      213: 920155694581988974
+    second: F01_opacity_color_5
+  - first:
+      213: -8968007576957586663
+    second: F01_opacity_color_6
+  - first:
+      213: -2186424128018502195
+    second: F01_opacity_color_7
+  - first:
+      213: 4791170897626644882
+    second: F01_opacity_color_8
+  - first:
+      213: 6306073966748272234
+    second: F01_opacity_color_9
+  - first:
+      213: 3558059040896016351
+    second: F01_opacity_color_10
+  - first:
+      213: -5036380303011535784
+    second: F01_opacity_color_11
+  - first:
+      213: 1437146276349544613
+    second: F01_opacity_color_12
+  - first:
+      213: -3085761320197041053
+    second: F01_opacity_color_13
+  - first:
+      213: -2297198694193529309
+    second: F01_opacity_color_14
+  - first:
+      213: 8711147303226933601
+    second: F01_opacity_color_15
+  - first:
+      213: 7918004532876967248
+    second: F01_opacity_color_16
+  - first:
+      213: -3949794618818651017
+    second: F01_opacity_color_17
+  - first:
+      213: -662984192688386566
+    second: F01_opacity_color_18
+  - first:
+      213: -1892554612907006309
+    second: F01_opacity_color_19
+  - first:
+      213: 6035079219794527304
+    second: F01_opacity_color_20
+  - first:
+      213: 5131400653334725495
+    second: F01_opacity_color_21
+  - first:
+      213: 5956203432453832184
+    second: F01_opacity_color_22
+  - first:
+      213: -5314412995176230849
+    second: F01_opacity_color_23
+  - first:
+      213: 7621252438285175879
+    second: F01_opacity_color_24
+  - first:
+      213: 2828642717199145911
+    second: F01_opacity_color_25
+  - first:
+      213: 6086321101224502159
+    second: F01_opacity_color_26
+  - first:
+      213: -834840064837798826
+    second: F01_opacity_color_27
+  - first:
+      213: 9147188329966533307
+    second: F01_opacity_color_28
+  - first:
+      213: -6247698973702846157
+    second: F01_opacity_color_29
+  - first:
+      213: 7053971915816905795
+    second: F01_opacity_color_30
+  - first:
+      213: 5142713493045185989
+    second: F01_opacity_color_31
+  - first:
+      213: -8215359174078981792
+    second: F01_opacity_color_32
+  - first:
+      213: 3578380489192163975
+    second: F01_opacity_color_33
+  - first:
+      213: 4273334653285453733
+    second: F01_opacity_color_34
+  - first:
+      213: 8252522125001469422
+    second: F01_opacity_color_35
+  - first:
+      213: 8724805394825388839
+    second: F01_opacity_color_36
+  - first:
+      213: 6378259494816083634
+    second: F01_opacity_color_37
+  - first:
+      213: -5843249246209519718
+    second: F01_opacity_color_38
+  - first:
+      213: 8178865742064683846
+    second: F01_opacity_color_39
+  - first:
+      213: 3140075248339117750
+    second: F01_opacity_color_40
+  - first:
+      213: 587178077954996960
+    second: F01_opacity_color_41
+  - first:
+      213: -198536056114457400
+    second: F01_opacity_color_42
+  - first:
+      213: -415020811942222675
+    second: F01_opacity_color_43
+  - first:
+      213: -2630448325280487353
+    second: F01_opacity_color_44
+  - first:
+      213: 4658894364510528316
+    second: F01_opacity_color_45
+  - first:
+      213: 8573421696350733053
+    second: F01_opacity_color_46
+  - first:
+      213: -4338437610016501898
+    second: F01_opacity_color_47
+  - first:
+      213: -44919564455448731
+    second: F01_opacity_color_48
+  - first:
+      213: 6120927426247987235
+    second: F01_opacity_color_49
+  - first:
+      213: -3947910553309959264
+    second: F01_opacity_color_50
+  - first:
+      213: -5887515384727487615
+    second: F01_opacity_color_51
+  - first:
+      213: -4164386792388397566
+    second: F01_opacity_color_52
+  - first:
+      213: -5497877983389709124
+    second: F01_opacity_color_53
+  - first:
+      213: 5238579484023003667
+    second: F01_opacity_color_54
+  - first:
+      213: 1630793947612802221
+    second: F01_opacity_color_55
+  - first:
+      213: 3966308039308063582
+    second: F01_opacity_color_56
+  - first:
+      213: -5339771994442426003
+    second: F01_opacity_color_57
+  - first:
+      213: 5020000282515499483
+    second: F01_opacity_color_58
+  - first:
+      213: -20419062943032810
+    second: F01_opacity_color_59
+  - first:
+      213: -4734985094447566642
+    second: F01_opacity_color_60
+  - first:
+      213: -6890351293415436032
+    second: F01_opacity_color_61
+  - first:
+      213: -6372446382391086817
+    second: F01_opacity_color_62
+  - first:
+      213: 8446828494142623146
+    second: F01_opacity_color_63
+  - first:
+      213: 7725214639541253014
+    second: F01_opacity_color_64
+  - first:
+      213: 7621519691972538355
+    second: F01_opacity_color_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 8
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: F01_opacity_color_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 954
+        width: 338
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab49b53c6b7187c70800000000000000
+      internalID: 8968944731637388474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_1
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 710
+        width: 347
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24630cb5d35504440800000000000000
+      internalID: 4918024515109271106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_2
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 995
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7964897d18f31ba10800000000000000
+      internalID: 1923388342764324503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_3
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 690
+        width: 261
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d52af7685f64bb80800000000000000
+      internalID: -8379950581137398313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_4
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 981
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e031f2c96d753d4d0800000000000000
+      internalID: -3111046338327932146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_5
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 982
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ebc91aabc05cc00800000000000000
+      internalID: 920155694581988974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_6
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 883
+        width: 353
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9137e609f9c3b8380800000000000000
+      internalID: -8968007576957586663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_7
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 918
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd2d19f6d248a1e0800000000000000
+      internalID: -2186424128018502195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 737
+        width: 367
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291c933fb88ad7240800000000000000
+      internalID: 4791170897626644882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_9
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 754
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a668e5b9cdca38750800000000000000
+      internalID: 6306073966748272234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_10
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 746
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf5976a8d3c06130800000000000000
+      internalID: 3558059040896016351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_11
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 389
+        width: 397
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854293d5cce2b1ab0800000000000000
+      internalID: -5036380303011535784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_12
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 707
+        width: 35
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8071c8ce4c1f310800000000000000
+      internalID: 1437146276349544613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_13
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 687
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364d308ad6c2d25d0800000000000000
+      internalID: -3085761320197041053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_14
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 707
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e7a1e65f5be10e0800000000000000
+      internalID: -2297198694193529309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 447
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16181f2915634e870800000000000000
+      internalID: 8711147303226933601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_16
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 328
+        width: 269
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d7018db2762ed60800000000000000
+      internalID: 7918004532876967248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_17
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 392
+        width: 253
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c909998b28f29c0800000000000000
+      internalID: -3949794618818651017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_18
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 417
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd0c1fa36b9cc6f0800000000000000
+      internalID: -662984192688386566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_19
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96a6a35b9b4cb5e0800000000000000
+      internalID: -1892554612907006309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_20
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 393
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844c13f3398e0c350800000000000000
+      internalID: 6035079219794527304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_21
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 0
+        width: 225
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7734936f4b5663740800000000000000
+      internalID: 5131400653334725495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_22
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 173
+        width: 325
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd7f59e67fa8a250800000000000000
+      internalID: 5956203432453832184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_23
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 316
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f301dc0b9896f36b0800000000000000
+      internalID: -5314412995176230849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_24
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 301
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c4197a6b024c960800000000000000
+      internalID: 7621252438285175879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_25
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 244
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb9623809b514720800000000000000
+      internalID: 2828642717199145911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_26
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 207
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83637b7bc4f67450800000000000000
+      internalID: 6086321101224502159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_27
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 182
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654341b526d0a64f0800000000000000
+      internalID: -834840064837798826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_28
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 230
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaf04d725751fe70800000000000000
+      internalID: 9147188329966533307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_29
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 236
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3398ed892e6bb49a0800000000000000
+      internalID: -6247698973702846157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_30
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 80
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c29d9751eb4e160800000000000000
+      internalID: 7053971915816905795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_31
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 84
+        width: 99
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd0196bca69e5740800000000000000
+      internalID: 5142713493045185989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_32
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 23
+        width: 103
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06996c6ab5e2dfd80800000000000000
+      internalID: -8215359174078981792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_33
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 64
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78acc798816f8a130800000000000000
+      internalID: 3578380489192163975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_34
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 54
+        width: 103
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af427fd93fed4b30800000000000000
+      internalID: 4273334653285453733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_35
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 11
+        width: 99
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeda3c12629d68270800000000000000
+      internalID: 8252522125001469422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_36
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 114
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723aaf4d74cb41970800000000000000
+      internalID: 8724805394825388839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_37
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 48
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be66c19731248850800000000000000
+      internalID: 6378259494816083634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_38
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 0
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fcc99f4cb98eea0800000000000000
+      internalID: -5843249246209519718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_39
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 32
+        width: 37
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b80651f0b218170800000000000000
+      internalID: 8178865742064683846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_40
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 102
+        width: 94
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6ef313dc9c39b20800000000000000
+      internalID: 3140075248339117750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_41
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 0
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea7764d953162800800000000000000
+      internalID: 587178077954996960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_42
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 68
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4d0344288ae3df0800000000000000
+      internalID: -198536056114457400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_43
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 31
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da42ac935cc8d3af0800000000000000
+      internalID: -415020811942222675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_44
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 55
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748a2a35f25ce7bd0800000000000000
+      internalID: -2630448325280487353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_45
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 53
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3328ba9db7b7a040800000000000000
+      internalID: 4658894364510528316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_46
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 54
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2cc90eb99eaf670800000000000000
+      internalID: 8573421696350733053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_47
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 0
+        width: 46
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f85cecaf5cac3c0800000000000000
+      internalID: -4338437610016501898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_48
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fea25e4e9606ff0800000000000000
+      internalID: -44919564455448731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_49
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 10
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32015796017e1f450800000000000000
+      internalID: 6120927426247987235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_50
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 3
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aba1f8c4443639c0800000000000000
+      internalID: -3947910553309959264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_51
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 0
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bbba373f75b4ea0800000000000000
+      internalID: -5887515384727487615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_52
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 10
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2067c54b6402536c0800000000000000
+      internalID: -4164386792388397566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_53
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc8d956a1d93b3b0800000000000000
+      internalID: -5497877983389709124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_54
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 11
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a17d8194c23b840800000000000000
+      internalID: 5238579484023003667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_55
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac615d747eb1a610800000000000000
+      internalID: 1630793947612802221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_56
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 5
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53bbb8b5282b0730800000000000000
+      internalID: 3966308039308063582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_57
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d691ea199a155e5b0800000000000000
+      internalID: -5339771994442426003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_58
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 0
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd962bbe8af9aa540800000000000000
+      internalID: 5020000282515499483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_59
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 7
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a52ae68f477bff0800000000000000
+      internalID: -20419062943032810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_60
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 0
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0fea4c424f94eb0800000000000000
+      internalID: -4734985094447566642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_61
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 4
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001d15a510e8060a0800000000000000
+      internalID: -6890351293415436032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_62
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 0
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f113b5327c58097a0800000000000000
+      internalID: -6372446382391086817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_63
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadc40023c9293570800000000000000
+      internalID: 8446828494142623146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_64
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693f083e8c9753b60800000000000000
+      internalID: 7725214639541253014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: F01_opacity_color_65
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffeaa087c315c960800000000000000
+      internalID: 7621519691972538355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      F01_opacity_color_0: 8968944731637388474
+      F01_opacity_color_1: 4918024515109271106
+      F01_opacity_color_10: 3558059040896016351
+      F01_opacity_color_11: -5036380303011535784
+      F01_opacity_color_12: 1437146276349544613
+      F01_opacity_color_13: -3085761320197041053
+      F01_opacity_color_14: -2297198694193529309
+      F01_opacity_color_15: 8711147303226933601
+      F01_opacity_color_16: 7918004532876967248
+      F01_opacity_color_17: -3949794618818651017
+      F01_opacity_color_18: -662984192688386566
+      F01_opacity_color_19: -1892554612907006309
+      F01_opacity_color_2: 1923388342764324503
+      F01_opacity_color_20: 6035079219794527304
+      F01_opacity_color_21: 5131400653334725495
+      F01_opacity_color_22: 5956203432453832184
+      F01_opacity_color_23: -5314412995176230849
+      F01_opacity_color_24: 7621252438285175879
+      F01_opacity_color_25: 2828642717199145911
+      F01_opacity_color_26: 6086321101224502159
+      F01_opacity_color_27: -834840064837798826
+      F01_opacity_color_28: 9147188329966533307
+      F01_opacity_color_29: -6247698973702846157
+      F01_opacity_color_3: -8379950581137398313
+      F01_opacity_color_30: 7053971915816905795
+      F01_opacity_color_31: 5142713493045185989
+      F01_opacity_color_32: -8215359174078981792
+      F01_opacity_color_33: 3578380489192163975
+      F01_opacity_color_34: 4273334653285453733
+      F01_opacity_color_35: 8252522125001469422
+      F01_opacity_color_36: 8724805394825388839
+      F01_opacity_color_37: 6378259494816083634
+      F01_opacity_color_38: -5843249246209519718
+      F01_opacity_color_39: 8178865742064683846
+      F01_opacity_color_4: -3111046338327932146
+      F01_opacity_color_40: 3140075248339117750
+      F01_opacity_color_41: 587178077954996960
+      F01_opacity_color_42: -198536056114457400
+      F01_opacity_color_43: -415020811942222675
+      F01_opacity_color_44: -2630448325280487353
+      F01_opacity_color_45: 4658894364510528316
+      F01_opacity_color_46: 8573421696350733053
+      F01_opacity_color_47: -4338437610016501898
+      F01_opacity_color_48: -44919564455448731
+      F01_opacity_color_49: 6120927426247987235
+      F01_opacity_color_5: 920155694581988974
+      F01_opacity_color_50: -3947910553309959264
+      F01_opacity_color_51: -5887515384727487615
+      F01_opacity_color_52: -4164386792388397566
+      F01_opacity_color_53: -5497877983389709124
+      F01_opacity_color_54: 5238579484023003667
+      F01_opacity_color_55: 1630793947612802221
+      F01_opacity_color_56: 3966308039308063582
+      F01_opacity_color_57: -5339771994442426003
+      F01_opacity_color_58: 5020000282515499483
+      F01_opacity_color_59: -20419062943032810
+      F01_opacity_color_6: -8968007576957586663
+      F01_opacity_color_60: -4734985094447566642
+      F01_opacity_color_61: -6890351293415436032
+      F01_opacity_color_62: -6372446382391086817
+      F01_opacity_color_63: 8446828494142623146
+      F01_opacity_color_64: 7725214639541253014
+      F01_opacity_color_65: 7621519691972538355
+      F01_opacity_color_7: -2186424128018502195
+      F01_opacity_color_8: 4791170897626644882
+      F01_opacity_color_9: 6306073966748272234
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: sp1
+  assetBundleName: 
+  assetBundleVariant: 

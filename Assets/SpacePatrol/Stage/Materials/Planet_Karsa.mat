@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Planet_Karsa
+  m_Shader: {fileID: 4800000, guid: f79162c56d7bd4443864420cc6f1c7e7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CloudMap:
+        m_Texture: {fileID: 2800000, guid: ec4549cfa7bc10b46b362c1965ec6713, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ColorMap:
+        m_Texture: {fileID: 2800000, guid: 9964912eb438b0745bc66f2aa67b0540, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GlossMap:
+        m_Texture: {fileID: 2800000, guid: ceccae21ff1e38a4e8add63949256bc0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: cba7e783324ba774785b55b17d7ccb86, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AtmospherePower: 3
+    - _CloudAmount: 0.1
+    - _CloudSpeed: 0.002
+    - _Gloss: 1
+    - _Lightning: 0
+    - _NormalStrength: 0.8
+    m_Colors:
+    - _Atmosphere: {r: 1.5, g: 0.69, b: 0.35999998, a: 1.5}
+    - _CloudColor: {r: 0.95, g: 0.75, b: 0.6, a: 1}
+    - _SunColor: {r: 1.7, g: 1.6, b: 1.45, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
